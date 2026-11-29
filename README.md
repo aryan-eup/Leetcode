@@ -231,6 +231,7 @@
 | [0048-rotate-image](https://github.com/aryan-eup/Leetcode/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/aryan-eup/Leetcode/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/aryan-eup/Leetcode/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/aryan-eup/Leetcode/tree/master/0070-climbing-stairs) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aryan-eup/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/aryan-eup/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/aryan-eup/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -403,6 +404,7 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/aryan-eup/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/aryan-eup/Leetcode/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/aryan-eup/Leetcode/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/aryan-eup/Leetcode/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/aryan-eup/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/aryan-eup/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -691,4 +693,8 @@
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/aryan-eup/Leetcode/tree/master/0287-find-the-duplicate-number) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/aryan-eup/Leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
