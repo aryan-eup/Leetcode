@@ -1,21 +1,17 @@
 class Solution {
 public:
-    int solve(int n,int c_sum,vector<int>&dp){
-        if(c_sum>n){
-            return 0;
-        }
-        if(c_sum==n){
-            return 1;
-        }
-        if(dp[c_sum]!=-1){
-            return dp[c_sum];
-        }
-        int ostep=solve(n,c_sum+1,dp);
-        int tstep=solve(n,c_sum+2,dp);
-        return dp[c_sum]=ostep+tstep;
-    }
     int climbStairs(int n) {
-        vector<int>dp(n+1,-1);
-        return solve(n,0,dp);
+        vector<int>dp(n+1);
+        if(n<=2){
+            return n;
+        }
+        int prev1=1;
+        int prev2=2;
+        for(int i=3;i<=n;i++){
+            int curr=prev1+prev2;
+            prev1=prev2;
+            prev2=curr;
+        }
+        return prev2;
     }
 };
